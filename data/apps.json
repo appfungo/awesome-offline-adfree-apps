@@ -1,0 +1,607 @@
+[
+  {
+    "name": "GrapheneOS PDF Viewer",
+    "platforms": [
+      "Android"
+    ],
+    "category": "PDF & Document Scanning",
+    "openSource": true,
+    "offlineNotes": "Omits android.permission.INTERNET; strict Storage Access Framework (SAF) per-file isolation; zero ads or telemetry.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/choose-offline-android-pdf-reader-without-internet",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Fossify Documents Beta",
+    "platforms": [
+      "Android"
+    ],
+    "category": "PDF & Document Scanning",
+    "openSource": true,
+    "offlineNotes": "Omits android.permission.INTERNET at manifest level; free, ad-free local document viewing.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/choose-offline-android-pdf-reader-without-internet",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "MuPDF",
+    "platforms": [
+      "Android"
+    ],
+    "category": "PDF & Document Scanning",
+    "openSource": true,
+    "offlineNotes": "Omits android.permission.INTERNET for OS-enforced offline rendering; fast and ad-free.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/choose-offline-android-pdf-reader-without-internet",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Opensolr PDF Reader",
+    "platforms": [
+      "Android"
+    ],
+    "category": "PDF & Document Scanning",
+    "openSource": true,
+    "offlineNotes": "Free, zero ads, zero IAPs, minimal permissions, no account registration required.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-ad-free-pdf-readers-for-android",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "PDF Viewer by djvlk",
+    "platforms": [
+      "Android"
+    ],
+    "category": "PDF & Document Scanning",
+    "openSource": "Verify on store",
+    "offlineNotes": "Zero ads; supports offline PDF form filling, text annotations, and local storage without mandatory cloud sync.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-ad-free-pdf-readers-for-android",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "PocketBook Reader",
+    "platforms": [
+      "Android"
+    ],
+    "category": "PDF & Document Scanning",
+    "openSource": false,
+    "offlineNotes": "Ad-free offline library management with PDF reflow, highlights, and optional cloud sync.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-ad-free-pdf-readers-for-android",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "FairScan",
+    "platforms": [
+      "Android"
+    ],
+    "category": "PDF & Document Scanning",
+    "openSource": true,
+    "offlineNotes": "100% free and ad-free; zero watermarks, on-device edge detection, no cloud uploads.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/fairscan-vs-oss-document-scanner-android",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "OSS Document Scanner",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "PDF & Document Scanning",
+    "openSource": true,
+    "offlineNotes": "Ad-free, watermark-free local PDF creation and offline OCR; no mandatory cloud account.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/fairscan-vs-oss-document-scanner-android",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Genius Scan",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "PDF & Document Scanning",
+    "openSource": false,
+    "offlineNotes": "Free local PDF export without watermarks or account sign-in; optional paid tier for cloud sync and OCR.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/free-microsoft-lens-alternatives-local-pdf",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Total Commander",
+    "platforms": [
+      "Android"
+    ],
+    "category": "File Managers",
+    "openSource": false,
+    "offlineNotes": "Offline dual-panel navigation, zip/unzip/unrar, built-in text editor, and modular LAN/FTP/SFTP/WebDAV plugins.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-ad-free-file-manager-apps-android",
+    "lastReviewed": "2026-12-17"
+  },
+  {
+    "name": "Ghost Commander File Manager",
+    "platforms": [
+      "Android"
+    ],
+    "category": "File Managers",
+    "openSource": true,
+    "offlineNotes": "Zero ads; offline local management plus optional plugins for FTP, SFTP, SMB, WebDAV, and root mode.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-ad-free-file-manager-apps-android",
+    "lastReviewed": "2026-12-17"
+  },
+  {
+    "name": "Amaze File Utilities",
+    "platforms": [
+      "Android"
+    ],
+    "category": "File Managers",
+    "openSource": true,
+    "offlineNotes": "Ad-free open-source companion file utility on Google Play; free trial followed by paid subscription or lifetime option.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-ad-free-file-manager-apps-android",
+    "lastReviewed": "2026-12-17"
+  },
+  {
+    "name": "Files by Google",
+    "platforms": [
+      "Android"
+    ],
+    "category": "File Managers",
+    "openSource": false,
+    "offlineNotes": "Ad-free local file browsing, built-in PDF viewing, and local document scanning with no watermarks.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/free-microsoft-lens-alternatives-local-pdf",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "ReadEra",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": false,
+    "offlineNotes": "100% ad-free free tier with no IAPs required; works completely offline with zero account setup.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-epub-reader-android",
+    "lastReviewed": "2026-12-19"
+  },
+  {
+    "name": "Librera Reader (F-Droid / GitHub)",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": true,
+    "offlineNotes": "Free offline TTS read-aloud, PDF reflow, custom CSS; use F-Droid/GitHub build for ad-free (Play Store free version has ads).",
+    "appfungoGuideUrl": "https://appfungo.com/articles/readera-vs-librera-reader",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Lithium: EPUB Reader",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": false,
+    "offlineNotes": "Clean offline EPUB reading with highlights and notes; optional paid Pro license adds Google Drive sync and extra themes.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-epub-reader-android",
+    "lastReviewed": "2026-12-19"
+  },
+  {
+    "name": "Musicolet",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": false,
+    "offlineNotes": "Requests zero internet permissions on Android; zero ads, up to 20 queues, built-in EQ; optional Pro for Chromecast.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-offline-music-player-android-no-ads",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "AIMP for Android",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": false,
+    "offlineNotes": "100% free with zero ads or IAPs; 20-band EQ, ReplayGain, FLAC/APE/OPUS/DSD support, and Samba/WebDAV shares.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/musicolet-vs-aimp-android-offline-music-player",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Oto Music",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": false,
+    "offlineNotes": "Zero ads; offline local playback with Android Auto and free Chromecast; optional paid upgrade for multi-band EQ and themes.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/musicolet-vs-oto-music",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Pulsar Music Player",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": false,
+    "offlineNotes": "Zero ads, gapless playback, smart playlists; optional $3.99 Pro unlocks 5-band equalizer and themes.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-offline-music-player-android-no-ads",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Cosmos : Offline Music Player",
+    "platforms": [
+      "iOS"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": true,
+    "offlineNotes": "Free, zero ads, zero IAPs, Apple Data Not Collected label; plays FLAC/WAV/Opus/DSD with CarPlay and graphic EQ.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-offline-music-player-iphone-no-ads",
+    "lastReviewed": "2026-12-17"
+  },
+  {
+    "name": "Local - Music Player",
+    "platforms": [
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": false,
+    "offlineNotes": "Zero ads, zero subscriptions, Data Not Collected label; supports MP3/AAC/WAV/M3U and synced offline lyrics.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-offline-music-player-iphone-no-ads",
+    "lastReviewed": "2026-12-17"
+  },
+  {
+    "name": "Sonora - Offline Music Player",
+    "platforms": [
+      "iOS"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": false,
+    "offlineNotes": "Free, zero ads, Data Not Collected label; gapless MP3/AAC/FLAC/WAV playback, tag editing, and AirPlay.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-offline-music-player-iphone-no-ads",
+    "lastReviewed": "2026-12-17"
+  },
+  {
+    "name": "Cassetteur",
+    "platforms": [
+      "iOS"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": false,
+    "offlineNotes": "Free, zero ads, Data Not Collected label; plays FLAC/ALAC/WAV/DSD from device folders, iCloud Drive, or USB-C drives.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-offline-music-player-iphone-no-ads",
+    "lastReviewed": "2026-12-17"
+  },
+  {
+    "name": "foobar2000",
+    "platforms": [
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": false,
+    "offlineNotes": "Free, zero ads, Data Not Collected label; native MP3/FLAC gapless playback, ReplayGain, FTP and USB File Sharing.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/foobar2000-vs-vlc-iphone-offline-music",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Tempus",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": true,
+    "offlineNotes": "Free, open-source, zero ads; supports offline track caching and Android Auto for self-hosted music servers.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-navidrome-subsonic-clients-android-iphone",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Amperfy",
+    "platforms": [
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": true,
+    "offlineNotes": "Free, open-source on App Store; supports offline song caching and CarPlay for self-hosted libraries.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-navidrome-subsonic-clients-android-iphone",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Spinwell for Navidrome",
+    "platforms": [
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": "Verify on store",
+    "offlineNotes": "Free, zero ads, Data Not Collected label; supports offline downloads and interactive synced lyrics.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-offline-music-player-iphone-no-ads",
+    "lastReviewed": "2026-12-17"
+  },
+  {
+    "name": "Symfonium",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": false,
+    "offlineNotes": "One-time purchase with no subscription or ads; smart offline caching for local files, Navidrome, Jellyfin, and Plex.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-navidrome-subsonic-clients-android-iphone",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "play:Sub",
+    "platforms": [
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": false,
+    "offlineNotes": "One-time $4.99 purchase with no subscription or ads; reliable background offline caching and CarPlay.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-navidrome-subsonic-clients-android-iphone",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Just (Video) Player",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": true,
+    "offlineNotes": "Zero ads, zero tracking, zero IAPs, no data collected on Play Store; AV1/HEVC/HDR10+/Dolby Vision.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-ad-free-offline-video-players-android",
+    "lastReviewed": "2026-12-19"
+  },
+  {
+    "name": "Next Player",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": true,
+    "offlineNotes": "Zero ads, zero IAPs, no data collected; folder/tree picker and ASS/SSA/SRT subtitle support.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-ad-free-offline-video-players-android",
+    "lastReviewed": "2026-12-19"
+  },
+  {
+    "name": "VLC for Android / Mobile",
+    "platforms": [
+      "Android",
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": true,
+    "offlineNotes": "100% free, open-source, zero ads, zero IAPs; plays local/USB media and supports Wi-Fi Sharing on iOS.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-ad-free-offline-video-players-android",
+    "lastReviewed": "2026-12-19"
+  },
+  {
+    "name": "NOVA Video Player",
+    "platforms": [
+      "Android",
+      "Android TV"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": true,
+    "offlineNotes": "Declares no data collected or shared on Play Store; plays local storage, USB drives, and SMB/UPnP/FTP/WebDAV shares.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-ad-free-offline-video-players-android",
+    "lastReviewed": "2026-12-19"
+  },
+  {
+    "name": "Kodi",
+    "platforms": [
+      "Android",
+      "Android TV"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": true,
+    "offlineNotes": "Zero ads, zero IAPs, no data collected; plays local storage, optical discs, and network media.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-ad-free-offline-video-players-android",
+    "lastReviewed": "2026-12-19"
+  },
+  {
+    "name": "Yak",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": "Verify on store",
+    "offlineNotes": "Zero ads, zero IAPs, no account required, no third-party analytics SDKs; RSS/Atom + OPML import/export.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-podcast-apps-for-android",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "LabCast+",
+    "platforms": [
+      "Android",
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Offline Media & Reading",
+    "openSource": false,
+    "offlineNotes": "Unlimited free audio podcasts with zero ads, zero tracking, and no account required (30-min daily cap on video/live radio).",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-podcast-apps-for-android",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Aegis Authenticator",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Privacy & Authenticators",
+    "openSource": true,
+    "offlineNotes": "Requests zero internet permission on Android; AES-256-GCM encrypted vault and automated local backups.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/aegis-authenticator-vs-ente-auth",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Ente Auth",
+    "platforms": [
+      "Android",
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Privacy & Authenticators",
+    "openSource": true,
+    "offlineNotes": "Works in offline local-only mode with no account required, or optional E2EE cloud sync; Cure53 audited.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/aegis-authenticator-vs-ente-auth",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Bitwarden",
+    "platforms": [
+      "Android",
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Privacy & Authenticators",
+    "openSource": true,
+    "offlineNotes": "Free unlimited passwords and device sync with zero-knowledge encryption and self-hosting option; pairs with standalone Bitwarden Authenticator.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/proton-pass-vs-bitwarden-free-android-iphone",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Proton Pass",
+    "platforms": [
+      "Android",
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Privacy & Authenticators",
+    "openSource": true,
+    "offlineNotes": "Free unlimited passwords and device sync, 10 hide-my-email aliases, and 3-person vault sharing; zero ads.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/proton-pass-vs-bitwarden-free-android-iphone",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Brave Browser",
+    "platforms": [
+      "Android",
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Privacy & Authenticators",
+    "openSource": true,
+    "offlineNotes": "Built-in Brave Shields block third-party ads and trackers out of the box without extensions (Rewards are opt-in).",
+    "appfungoGuideUrl": "https://appfungo.com/articles/brave-shields-vs-firefox-ublock-origin-android",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Firefox + uBlock Origin",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Privacy & Authenticators",
+    "openSource": true,
+    "offlineNotes": "Preserves Manifest V2 webRequest API on Android for full uBlock Origin dynamic filtering and custom filter lists; zero telemetry in uBO.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/brave-shields-vs-firefox-ublock-origin-android",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "AdGuard for Safari",
+    "platforms": [
+      "iOS",
+      "iPadOS",
+      "macOS"
+    ],
+    "category": "Privacy & Authenticators",
+    "openSource": true,
+    "offlineNotes": "Uses Apple's native Content Blocker framework to block display ads and trackers in Safari without proxying traffic.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-ad-blocking-mobile-browsers-android-iphone",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Obsidian",
+    "platforms": [
+      "Android",
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Productivity & Everyday Utilities",
+    "openSource": false,
+    "offlineNotes": "Works completely offline with plain local Markdown files and zero account lock-in; all core features free.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-offline-note-taking-apps-android-ios",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Simplenote",
+    "platforms": [
+      "Android",
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Productivity & Everyday Utilities",
+    "openSource": true,
+    "offlineNotes": "Free unlimited plain-text notes with zero ads; caches notes for offline access after initial account sign-in.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-offline-note-taking-apps-android-ios",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Loop Habit Tracker",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Productivity & Everyday Utilities",
+    "openSource": true,
+    "offlineNotes": "100% free, zero ads, zero IAPs, works completely offline with no account or tracking; CSV/SQLite export.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-habit-tracking-apps-iphone-android",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Streaks",
+    "platforms": [
+      "iOS",
+      "iPadOS",
+      "macOS"
+    ],
+    "category": "Productivity & Everyday Utilities",
+    "openSource": false,
+    "offlineNotes": "One-time $5.99 purchase with no recurring subscription or ads; HealthKit integration and native widgets.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-habit-tracking-apps-iphone-android",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Snapseed",
+    "platforms": [
+      "Android",
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Productivity & Everyday Utilities",
+    "openSource": false,
+    "offlineNotes": "100% free standalone editor with 29+ tools, RAW support, zero ads, and zero subscription paywalls; works offline.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-photo-editing-apps-iphone-android",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Apple Notes / Files",
+    "platforms": [
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Productivity & Everyday Utilities",
+    "openSource": false,
+    "offlineNotes": "Pre-installed on iOS with zero ads or watermarks; saves scanned PDFs directly to local On My iPhone storage.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/free-microsoft-lens-alternatives-local-pdf",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Apple Voice Memos",
+    "platforms": [
+      "iOS",
+      "iPadOS"
+    ],
+    "category": "Productivity & Everyday Utilities",
+    "openSource": false,
+    "offlineNotes": "Pre-installed on iPhone with zero subscription cost; on-device recording and transcription on supported iPhones.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-ai-voice-recorder-meeting-transcription-apps",
+    "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Google Recorder",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Productivity & Everyday Utilities",
+    "openSource": false,
+    "offlineNotes": "Exclusive to Google Pixel phones; offline on-device speech-to-text transcription with zero subscription or ads.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-ai-voice-recorder-meeting-transcription-apps",
+    "lastReviewed": "2026-12-20"
+  }
+]

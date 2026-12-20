@@ -603,5 +603,16 @@
     "offlineNotes": "Exclusive to Google Pixel phones; offline on-device speech-to-text transcription with zero subscription or ads.",
     "appfungoGuideUrl": "https://appfungo.com/articles/best-ai-voice-recorder-meeting-transcription-apps",
     "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "yoio",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Productivity & Everyday Utilities",
+    "openSource": true,
+    "offlineNotes": "Brazilian MIT chatbot with no AI or language model; core rule-based YIO-3 chat, dictionary and memory work on-device and research questions queue offline. Zero ads and account is optional. Declares INTERNET for optional online research, link previews and account sync, so it is offline-first for core chat, not network-free. Source: https://github.com/bitchballout/yoio-bot",
+    "appfungoGuideUrl": null,
+    "lastReviewed": "2026-12-19"
   }
 ]

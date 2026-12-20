@@ -23,7 +23,7 @@ Every entry is verified against [AppFungo's hands-on testing methodology](https:
 - [File Managers](#file-managers) (4)
 - [Offline Media & Reading](#offline-media--reading) (24)
 - [Privacy & Authenticators](#privacy--authenticators) (7)
-- [Productivity & Everyday Utilities](#productivity--everyday-utilities) (8)
+- [Productivity & Everyday Utilities](#productivity--everyday-utilities) (9)
 - [How to Contribute / Report Enshittification](#how-to-contribute--report-enshittification)
 
 ---
@@ -104,6 +104,7 @@ Every entry is verified against [AppFungo's hands-on testing methodology](https:
 | **Apple Notes / Files** | iOS, iPadOS | Native iOS document scanner & local PDFs | Built-in OS Utility (Free) | Pre-installed on iOS with zero ads or watermarks; saves scanned PDFs directly to local On My iPhone storage. | [AppFungo Guide](https://appfungo.com/articles/free-microsoft-lens-alternatives-local-pdf) |
 | **Apple Voice Memos** | iOS, iPadOS | On-device audio recording & transcripts | Built-in OS Utility (Free) | Pre-installed on iPhone with zero subscription cost; on-device recording and transcription on supported iPhones. | [AppFungo Guide](https://appfungo.com/articles/best-ai-voice-recorder-meeting-transcription-apps) |
 | **Google Recorder** | Android | Offline on-device AI voice transcription | Built-in Pixel Utility (Free) | Exclusive to Google Pixel phones; offline on-device speech-to-text transcription with zero subscription or ads. | [AppFungo Guide](https://appfungo.com/articles/best-ai-voice-recorder-meeting-transcription-apps) |
+| **[yoio](https://github.com/bitchballout/yoio-bot)** | Android | Brazilian rule-based chatbot, no AI or language model | Open Source (MIT) | Core YIO-3 chat, dictionary and memory work on-device; research questions queue offline. Zero ads, account optional. Declares INTERNET for optional online research, link previews and account sync, so core chat is offline-first, not network-free. | Pending editorial review |
 
 ---
 

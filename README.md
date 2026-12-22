@@ -104,6 +104,7 @@ Every entry is verified against [AppFungo's hands-on testing methodology](https:
 | **Apple Notes / Files** | iOS, iPadOS | Native iOS document scanner & local PDFs | Built-in OS Utility (Free) | Pre-installed on iOS with zero ads or watermarks; saves scanned PDFs directly to local On My iPhone storage. | [AppFungo Guide](https://appfungo.com/articles/free-microsoft-lens-alternatives-local-pdf) |
 | **Apple Voice Memos** | iOS, iPadOS | On-device audio recording & transcripts | Built-in OS Utility (Free) | Pre-installed on iPhone with zero subscription cost; on-device recording and transcription on supported iPhones. | [AppFungo Guide](https://appfungo.com/articles/best-ai-voice-recorder-meeting-transcription-apps) |
 | **Google Recorder** | Android | Offline on-device AI voice transcription | Built-in Pixel Utility (Free) | Exclusive to Google Pixel phones; offline on-device speech-to-text transcription with zero subscription or ads. | [AppFungo Guide](https://appfungo.com/articles/best-ai-voice-recorder-meeting-transcription-apps) |
+| **Mohnish Island** | Android | Dynamic Island style live-activity pill and everyday tools | Open Source (MIT) | Free with zero ads or tracking; no INTERNET permission, core features work on-device, including the offline QR/document scanner. | Pending editorial review |
 
 ---
 

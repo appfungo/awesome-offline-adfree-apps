@@ -603,5 +603,16 @@
     "offlineNotes": "Exclusive to Google Pixel phones; offline on-device speech-to-text transcription with zero subscription or ads.",
     "appfungoGuideUrl": "https://appfungo.com/articles/best-ai-voice-recorder-meeting-transcription-apps",
     "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Mohnish Island",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Productivity & Everyday Utilities",
+    "openSource": true,
+    "offlineNotes": "Free MIT live-activity pill with music, charging, timer and offline QR/document scanner tools; no ads, tracking or INTERNET permission, so core features stay on-device.",
+    "appfungoGuideUrl": null,
+    "lastReviewed": "2026-12-22"
   }
 ]

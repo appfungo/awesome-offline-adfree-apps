@@ -145,6 +145,29 @@
     "lastReviewed": "2026-12-20"
   },
   {
+    "name": "Cx File Explorer",
+    "platforms": [
+      "Android",
+      "Android TV"
+    ],
+    "category": "File Managers",
+    "openSource": false,
+    "offlineNotes": "No \"Contains ads\" badge and no third-party data sharing on Play Store (collects Firebase analytics/crash diagnostics); local, SMB/FTP/FTPS/SFTP/WebDAV, Recycle bin, and Shizuku /Android/data workaround.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/cx-file-explorer-vs-solid-explorer-android",
+    "lastReviewed": "2026-12-23"
+  },
+  {
+    "name": "Solid Explorer",
+    "platforms": [
+      "Android"
+    ],
+    "category": "File Managers",
+    "openSource": false,
+    "offlineNotes": "Free tier contains ads and third-party data sharing (opt-out in settings); paid Pro removes ads and unlocks AES-256 file encryption, TLS FTP, and dual-pane SMB/SFTP/FTP/WebDAV/root workflows.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/cx-file-explorer-vs-solid-explorer-android",
+    "lastReviewed": "2026-12-23"
+  },
+  {
     "name": "ReadEra",
     "platforms": [
       "Android"
@@ -343,9 +366,9 @@
     ],
     "category": "Offline Media & Reading",
     "openSource": true,
-    "offlineNotes": "Zero ads, zero tracking, zero IAPs, no data collected on Play Store; AV1/HEVC/HDR10+/Dolby Vision.",
-    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-ad-free-offline-video-players-android",
-    "lastReviewed": "2026-12-19"
+    "offlineNotes": "Zero ads, zero tracking, zero IAPs, no data collected; Android 6.0+, system file chooser, AV1/HEVC/HDR10+/Dolby Vision.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/next-player-vs-just-video-player-android",
+    "lastReviewed": "2026-12-24"
   },
   {
     "name": "Next Player",
@@ -354,9 +377,9 @@
     ],
     "category": "Offline Media & Reading",
     "openSource": true,
-    "offlineNotes": "Zero ads, zero IAPs, no data collected; folder/tree picker and ASS/SSA/SRT subtitle support.",
-    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-ad-free-offline-video-players-android",
-    "lastReviewed": "2026-12-19"
+    "offlineNotes": "Zero ads, zero IAPs, no data collected; Material 3 tree/folder picker, SMB/FTP/SFTP/WebDAV, and FFmpeg/libass ASS/SSA styling.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/next-player-vs-just-video-player-android",
+    "lastReviewed": "2026-12-24"
   },
   {
     "name": "VLC for Android / Mobile",
@@ -379,9 +402,9 @@
     ],
     "category": "Offline Media & Reading",
     "openSource": true,
-    "offlineNotes": "Declares no data collected or shared on Play Store; plays local storage, USB drives, and SMB/UPnP/FTP/WebDAV shares.",
-    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-ad-free-offline-video-players-android",
-    "lastReviewed": "2026-12-19"
+    "offlineNotes": "Zero ads, no data collected or shared on Play Store; local/USB + SMB/SFTP/FTP/WebDAV/UPnP, TMDb library, libass ASS/SSA, and AC3/DTS passthrough.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/nova-video-player-vs-vlc-android",
+    "lastReviewed": "2026-12-25"
   },
   {
     "name": "Kodi",
@@ -505,6 +528,102 @@
     "offlineNotes": "Uses Apple's native Content Blocker framework to block display ads and trackers in Safari without proxying traffic.",
     "appfungoGuideUrl": "https://appfungo.com/articles/best-ad-blocking-mobile-browsers-android-iphone",
     "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Fossify Messages",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Communication",
+    "openSource": true,
+    "offlineNotes": "Zero ads, no internet connection required, no data collected; SMS/MMS group messaging, keyword/number blocking, and local SMS backup export/import (no RCS).",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-open-source-sms-apps-android-no-ads",
+    "lastReviewed": "2026-12-22"
+  },
+  {
+    "name": "QUIK SMS",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Communication",
+    "openSource": true,
+    "offlineNotes": "Active continuation of QKSMS for Android 6.0+; free, zero ads, scheduled messages, delayed sending, voice messages, and any-file attachments (no RCS).",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-open-source-sms-apps-android-no-ads",
+    "lastReviewed": "2026-12-22"
+  },
+  {
+    "name": "SMS Tech",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Communication",
+    "openSource": true,
+    "offlineNotes": "Omits INTERNET permission; zero ads/trackers, SQLCipher Room DB encryption, PIN/biometric lock, hidden vault, and AES-256-GCM .smsbk local backups (carrier SMS itself is plaintext).",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-open-source-sms-apps-android-no-ads",
+    "lastReviewed": "2026-12-22"
+  },
+  {
+    "name": "Messages by Anindra",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Communication",
+    "openSource": true,
+    "offlineNotes": "Omits INTERNET permission in manifest; zero ads/trackers, Android 10+, per-message dual-SIM selection, scheduled texts, and local database backup/restore.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-open-source-sms-apps-android-no-ads",
+    "lastReviewed": "2026-12-22"
+  },
+  {
+    "name": "Deku SMS",
+    "platforms": [
+      "Android"
+    ],
+    "category": "Communication",
+    "openSource": true,
+    "offlineNotes": "Zero ads, no data collected; optional Signal Double Ratchet E2EE over SMS (requires both parties on DekuSMS) and HTTP/SFTP/SMTP/RabbitMQ forwarding (proof-of-concept caveats).",
+    "appfungoGuideUrl": "https://appfungo.com/articles/best-free-open-source-sms-apps-android-no-ads",
+    "lastReviewed": "2026-12-22"
+  },
+  {
+    "name": "SimpleX Chat",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop"
+    ],
+    "category": "Communication",
+    "openSource": true,
+    "offlineNotes": "No phone number, email, or user ID; Double Ratchet + sntrup761 post-quantum key exchange in 1-on-1 chats, local user-created backups, and direct Android background service.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/session-vs-simplex-chat-vs-signal-no-phone-number",
+    "lastReviewed": "2026-12-27"
+  },
+  {
+    "name": "Session",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "Mac",
+      "Linux"
+    ],
+    "category": "Communication",
+    "openSource": true,
+    "offlineNotes": "No phone number or email (randomized Account ID); onion-routed decentralized nodes, zero trackers, 14-day recovery retention; Protocol V1 lacks Perfect Forward Secrecy as of Nov 2026.",
+    "appfungoGuideUrl": "https://appfungo.com/articles/session-vs-simplex-chat-vs-signal-no-phone-number",
+    "lastReviewed": "2026-12-27"
+  },
+  {
+    "name": "Signal",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop"
+    ],
+    "category": "Communication",
+    "openSource": true,
+    "offlineNotes": "Zero ads or trackers; PQXDH + SPQR Triple Ratchet post-quantum E2EE and 1,000-member groups; standard accounts require a phone number ($2.99 Android beta v8.28+ numberless login).",
+    "appfungoGuideUrl": "https://appfungo.com/articles/session-vs-simplex-chat-vs-signal-no-phone-number",
+    "lastReviewed": "2026-12-27"
   },
   {
     "name": "Obsidian",

@@ -24,7 +24,7 @@ Every entry is verified against [AppFungo's hands-on testing methodology](https:
 - [Offline Media & Reading](#offline-media--reading) (24)
 - [Privacy & Authenticators](#privacy--authenticators) (7)
 - [Communication](#communication) (8)
-- [Productivity & Everyday Utilities](#productivity--everyday-utilities) (8)
+- [Productivity & Everyday Utilities](#productivity--everyday-utilities) (9)
 - [How to Contribute / Report Enshittification](#how-to-contribute--report-enshittification)
 
 ---
@@ -120,6 +120,7 @@ Every entry is verified against [AppFungo's hands-on testing methodology](https:
 | **Apple Notes / Files** | iOS, iPadOS | Native iOS document scanner & local PDFs | Built-in OS Utility (Free) | Pre-installed on iOS with zero ads or watermarks; saves scanned PDFs directly to local On My iPhone storage. | [AppFungo Guide](https://appfungo.com/articles/free-microsoft-lens-alternatives-local-pdf) |
 | **Apple Voice Memos** | iOS, iPadOS | On-device audio recording & transcripts | Built-in OS Utility (Free) | Pre-installed on iPhone with zero subscription cost; on-device recording and transcription on supported iPhones. | [AppFungo Guide](https://appfungo.com/articles/best-ai-voice-recorder-meeting-transcription-apps) |
 | **Google Recorder** | Android | Offline on-device AI voice transcription | Built-in Pixel Utility (Free) | Exclusive to Google Pixel phones; offline on-device speech-to-text transcription with zero subscription or ads. | [AppFungo Guide](https://appfungo.com/articles/best-ai-voice-recorder-meeting-transcription-apps) |
+| **[Sidefill: Full Screen Safari](https://apps.apple.com/app/id6830004679)** | iOS | Safari extension for iPhone Duo outer display | One-Time Paid ($2.99 USD, Closed Source) | One-time $2.99 US App Store purchase with no subscription, IAP, or ads; no account, analytics, or network requests—adjusts phone-width Safari layouts locally on-device. | Pending editorial review |
 
 ---
 

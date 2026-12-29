@@ -722,5 +722,16 @@
     "offlineNotes": "Exclusive to Google Pixel phones; offline on-device speech-to-text transcription with zero subscription or ads.",
     "appfungoGuideUrl": "https://appfungo.com/articles/best-ai-voice-recorder-meeting-transcription-apps",
     "lastReviewed": "2026-12-20"
+  },
+  {
+    "name": "Sidefill: Full Screen Safari",
+    "platforms": [
+      "iOS"
+    ],
+    "category": "Productivity & Everyday Utilities",
+    "openSource": false,
+    "offlineNotes": "One-time purchase ($2.99 USD on the US App Store, no subscription or IAP) with zero ads, zero analytics, no account, and zero network requests; adjusts phone-width Safari layouts locally on-device for the iPhone Duo outer display.",
+    "appfungoGuideUrl": null,
+    "lastReviewed": "2026-12-29"
   }
 ]
